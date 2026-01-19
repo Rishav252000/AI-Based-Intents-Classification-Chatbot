@@ -1,0 +1,120 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Hey there",
+        "Hi there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "How are you",
+        "How are you doing",
+        "How is it going",
+        "Is anyone there",
+        "Hello assistant",
+        "Greetings",
+        "Whats up",
+        "What is up today",
+        "Nice to meet you"
+      ],
+      "responses": [
+        "Hello!",
+        "Hi there, how can I help you?",
+        "Greetings! What can I do for you today?",
+        "Good to see you again!"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "See you soon",
+        "Talk to you later",
+        "I am leaving now",
+        "I have to go",
+        "Catch you later",
+        "Have a nice day",
+        "Have a good day",
+        "Thanks goodbye",
+        "Bye bye",
+        "See ya",
+        "Cya"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "Talk to you later!",
+        "See you soon!",
+        "Sad to see you go, take care!"
+      ]
+    },
+
+    {
+      "tag": "programming",
+      "patterns": [
+        "What is programming",
+        "What is computer programming",
+        "What is coding",
+        "Explain coding",
+        "Tell me about programming",
+        "Tell me about software development",
+        "What does a programmer do",
+        "What is software engineering",
+        "Explain software development",
+        "Difference between programming and coding",
+        "What does coding mean",
+        "Why is programming important",
+        "How does programming work"
+      ],
+      "responses": [
+        "Programming is the process of writing instructions that a computer can understand to perform tasks and solve problems."
+      ]
+    },
+
+    {
+      "tag": "resource",
+      "patterns": [
+        "Where can I learn programming",
+        "Where can I learn to code",
+        "Best way to learn programming",
+        "Best way to learn coding",
+        "How can I start learning programming",
+        "How can I learn software development",
+        "Recommend programming resources",
+        "Good coding resources",
+        "Best websites to learn coding",
+        "Can you suggest programming tutorials",
+        "How do beginners learn programming",
+        "Online platforms for coding practice"
+      ],
+      "responses": [
+        "You can learn programming from online platforms like tutorials, coding practice websites, and video courses."
+      ]
+    },
+
+    {
+      "tag": "stocks",
+      "patterns": [
+        "What are my stocks",
+        "Which stocks do I own",
+        "Show my stock portfolio",
+        "Display my investments",
+        "What shares do I have",
+        "List my stock holdings",
+        "Check my investment portfolio",
+        "Show my equity investments",
+        "Do I own any stocks",
+        "What is my stock balance"
+      ],
+      "responses": [
+        "Here is your stock portfolio information."
+      ]
+    }
+  ]
+}
